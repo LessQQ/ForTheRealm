@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "scene": "The Missing Satchel",
+  "actions": [
+    {
+      "type": "dialogue",
+      "title": "A note by the road",
+      "text": "A traveler asks you to recover a missing satchel."
+    },
+    {
+      "type": "questStart",
+      "id": "missing_satchel",
+      "title": "The Missing Satchel",
+      "description": "A traveler lost a satchel somewhere in Greenhollow.",
+      "objective": "Search the nearby woods.",
+      "required": 2
+    },
+    {
+      "type": "giveItem",
+      "item": "Redberry tonic",
+      "quantity": 1
+    },
+    {
+      "type": "giveCurrency",
+      "gold": 1,
+      "silver": 5,
+      "copper": 0
+    },
+    {
+      "type": "setFlag",
+      "id": "traveler_met",
+      "value": true
+    },
+    {
+      "type": "heal",
+      "health": 10,
+      "mana": 5
+    }
+  ]
+}
